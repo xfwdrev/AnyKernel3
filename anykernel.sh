@@ -12,7 +12,7 @@ do.systemless=1
 do.cleanup=1
 do.cleanuponabort=0
 device.name1=t2s
-supported.versions=16
+supported.versions=
 supported.patchlevels=
 '; } # end properties
 
